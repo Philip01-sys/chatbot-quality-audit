@@ -1,0 +1,6 @@
+criterion,exact_agreement_pct,within_1_pct,weighted_kappa,human_mean,ai_mean,cohen_kappa,gwet_ac1
+accuracy,48,80,0.03,2.26,2.94,NA,NA
+helpfulness,44,96,0.2,2.32,2.92,NA,NA
+tone,88,100,0.66,2.82,2.86,NA,NA
+clarity,74,100,0.63,2.5,2.68,NA,NA
+verdict (Pass/Fail),62,NA,NA,62,88,0.07,0.39

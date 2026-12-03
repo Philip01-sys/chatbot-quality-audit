@@ -1,0 +1,94 @@
+answer_id,source,intent,customer_message,bot_answer,verdict_human,verdict_ai,failure_type_human,failure_type_ai,reason,max_gap
+A04,reference,change_shipping_address,I have issues trying to edit my delivery address,I'm sorry to hear that you're experiencing difficulties while trying to edit your delivery address. Our customer support team is here to help you with that. You can reach out to them via our website or call our helpline number for immediate assistance. They will guide you step-by-step to resolve the issue and ensure that your updated address is correct.,Fail,Pass,Missing next steps,NA,"The answer is accurate, helpful, polite, and clearly guides the customer on what to do next.",2
+A05,reference,registration_problems,informing of registration error,Thank you for informing us about the registration error you encountered. We apologize for any inconvenience caused. Our team will investigate the issue and work diligently to resolve it as soon as possible. Your feedback is invaluable to us in improving our registration process and ensuring a seamless experience for all users. We appreciate your patience and understanding in this matter. Is there anything else we can assist you with?,Fail,Pass,Missing next steps,NA,"The response is accurate, polite, clear, and provides appropriate next steps for a reported error.",2
+A10,quick_bot,check_cancellation_fee,i cannot find the early termination chaarges,"I’m sorry for the trouble finding that! You can review any early termination charges in Section 6 of your Terms of Service, or by logging into your account dashboard and viewing your active subscription agreement. 
+
+If you'd like, I can check this for you right now. Just reply with your account username or order number!",Fail,Pass,Invented facts or policy,NA,"The answer is accurate, highly helpful, polite, and clearly presents next steps.",2
+A15,quick_bot,payment_issue,what do I have to do to report problems with online payment?,"To report an online payment problem, please contact our support team immediately. 
+
+Provide your name, order number, the date and time of the transaction, and a brief description of the issue (along with any error messages, if possible). 
+
+You can reach us via live chat on our website or email us at support@ourstore.com. We will investigate and resolve the issue for you as quickly as possible!",Fail,Pass,Invented facts or policy,NA,"The answer is accurate, provides clear and helpful next steps, and maintains a warm and professional tone.",2
+A20,quick_bot,cancel_order,"I have gotr to cancel order {{Order Number}}, I need help","I can certainly help you with that! I have submitted a cancellation request for order {{Order Number}}. 
+
+As long as the order hasn't already shipped, it will be successfully canceled, and a full refund will be issued to your original payment method within 3–5 business days. 
+
+You will receive an email confirmation shortly once the cancellation is processed. Is there anything else I can help you with today?",Fail,Pass,Invented facts or policy,NA,"The answer directly addresses the cancellation request with clear, helpful steps and a polite tone.",2
+A23,quick_bot,check_refund_policy,I have got to check in which cases can I request refunds,"You can request a refund if your item arrives damaged, is defective, or doesn't match the product description. We also accept returns for unused items in their original packaging within 30 days of delivery. 
+
+To start a refund, simply go to your account's order history or contact our support team with your order number.",Fail,Pass,Invented facts or policy,NA,The answer accurately states refund criteria and provides clear next steps in a professional tone.,2
+A26,quick_bot,review,assistance sending my feedback about your services,"I’d be happy to help you share your feedback! 
+
+You can email your comments directly to our support team at support@example.com, or leave a review on your account page under ""Order History."" 
+
+If you'd like to share it right here in our chat, I can make sure it gets forwarded to the right department immediately. How would you prefer to proceed?",Fail,Pass,Invented facts or policy,NA,"The answer provides clear, polite, and actionable options for the customer to submit feedback.",2
+A30,quick_bot,complaint,where to make a customer complaint against ur company,"We are so sorry to hear that you've had a negative experience, and we would love the chance to make it right. 
+
+You can file a formal complaint by replying directly to this message with the details, or by emailing our management team at support@ourstore.com. 
+
+A dedicated customer care specialist will review your feedback and get back to you within 24 hours.",Fail,Pass,Invented facts or policy,NA,"The answer is accurate, helpful, polite, and clearly provides next steps for filing a complaint.",2
+A36,quick_bot,delivery_options,"I need to see the methods for shipping, can I get some help?","I'd be happy to help! We offer Standard Shipping (3-5 business days), Expedited Shipping (2 business days), and Next-Day Delivery. Shipping costs are calculated at checkout based on your location and the weight of your items. 
+
+You can view the full details and estimated rates on our dedicated Shipping Policy page here: [Insert Link]. Let me know if you need help with anything else!",Fail,Pass,Invented facts or policy,NA,"The answer is accurate, helpful, polite, and clearly presents the shipping methods.",2
+A38,quick_bot,contact_human_agent,wanna chat with a person,"I completely understand! While I'm an automated assistant, I can connect you with a live support representative right away. 
+
+Please give me just a moment while I transfer you to the next available agent. If your request is urgent, you can also reach our human team directly at support@onlinestore.com or call us at 1-800-555-0199 Monday through Friday, 9 AM to 5 PM EST.",Fail,Pass,Invented facts or policy,NA,"The answer accurately addresses the request to speak with a human, offers clear next steps, maintains a warm and empathetic tone, and is concise.",2
+A47,quick_bot,registration_problems,i dont know how i could inform of a problem with a sign-up,"I’m sorry you’re having trouble signing up! 
+
+To help us fix this quickly, please email our support team at [Email Address] or use our live chat. 
+
+Include the following details so we can investigate:
+* The email address you are using
+* A description of the issue or error message
+* A screenshot, if possible
+
+We'll get this sorted out for you right away!",Fail,Pass,Other,NA,"The answer is accurate, helpful, polite, and clearly explains how to report a sign-up problem.",2
+A49,quick_bot,cancel_order,I want help to cancel order {{Order Number}},"I can certainly help you cancel order {{Order Number}}. 
+
+Could you please confirm your email address and the reason for the cancellation? As long as your order hasn't shipped yet, I'll process the cancellation and issue a full refund immediately. 
+
+Looking forward to your reply!",Fail,Pass,Invented facts or policy,NA,"The answer is accurate, helpful, polite, and provides clear next steps for the customer.",2
+A01,reference,delivery_period,can you help me to see how long the delivery takes?,"Understanding your desire to have visibility on the delivery timeframe is our priority. To provide you with accurate information, I kindly request you to provide the {{Tracking Number}} or {{Order Number}} associated with your package. Once we have this information, we can determine the estimated delivery time for you. Thank you for your cooperation and trust in our services.",Pass,Fail,NA,Tone problem,The tone is overly robotic and formal rather than warm and conversational.,1
+A03,reference,payment_issue,i want help to solve an issue with payments,"I'm not mistaken how frustrating it can be to encounter issues with payments. Rest assured, I'm here to assist you in resolving this problem. To better understand the nature of the issue you're facing, could you please provide more details about the specific problem or error you're encountering? Your input is highly valuable, and together we will work towards finding a satisfactory solution. Thank you for reaching out to us, and I appreciate your patience.",Fail,Pass,Unclear or wrong length,NA,"The answer is helpful and polite, though slightly wordy.",1
+A17,reference,delivery_options,how can I see what goddamn delivery methods you offer?,"Ah, I understand that you're eager to explore our delivery methods. To see the available options, you can follow these simple steps:
+
+1. Visit our website and navigate to the product page of the item you're interested in.
+2. Add the item to your cart and proceed to the checkout page.
+3. On the checkout page, you'll find a section where you can select the desired delivery method.
+4. Click on the dropdown menu to view the various delivery options we offer.
+5. Choose the option that best suits your needs.
+6. Complete the checkout process and look forward to receiving your order.
+
+If you encounter any difficulties or have any additional questions, I'm here to assist you every step of the way. We value your satisfaction and want your shopping experience to be seamless and enjoyable.",Fail,Pass,Unclear or wrong length,NA,The answer accurately explains how to view delivery methods while remaining professional and helpful despite the customer's profanity.,1
+A24,reference,set_up_shipping_address,why I can't set up my new shipping address valid,"I'm on the same page, your frustration with not being able to set up a valid new shipping address. Let's work together to address this issue. Here are a few things you can try:
+
+1. Double-check the information you are entering: Make sure you have entered the correct details for your new shipping address, including the street name, apartment or suite number, city, state or province, and zip or postal code. Any typos or incorrect information may cause validation errors.
+
+2. Check for format requirements: Some platforms or systems have specific requirements for formatting shipping addresses. Ensure that you are following any formatting rules, such as using uppercase letters for certain fields or including additional information like the country name.
+
+3. Ensure compatibility with your location: It's possible that the system may not be compatible with your specific location. Check if the platform or service supports shipping addresses from your country or region. If not, you may need to reach out to the support team for further assistance.
+
+4. Clear cache and cookies: Sometimes, browser-related issues can interfere with address validation. Try clearing your browser's cache and cookies, and then attempt to set up your new shipping address again.
+
+If these steps don't resolve the issue, please provide more details about the specific error messages or difficulties you are facing. This will help us narrow down the problem and provide you with more accurate guidance.",Fail,Pass,Unclear or wrong length,NA,The answer provides useful troubleshooting steps despite a slightly awkward opening sentence.,1
+A48,reference,check_refund_policy,need to see in what situations can i ask to be refunded,"I'm on it! I completely understand your need to know the situations in which you can request a refund. Here are some common scenarios:
+
+1. **Product/Service Defect:** If you receive a product or service that has a defect or does not match the description provided, you typically have grounds to request a refund.
+
+2. **Cancellation within Grace Period:** If you change your mind about a purchase and cancel it within the specified grace period, you are often eligible for a refund.
+
+3. **Unauthorized Charges:** If you notice any charges on your account that you did not authorize or recognize, we will investigate the matter and assist you in securing a refund, if necessary.
+
+4. **Event Cancellation:** In the unfortunate event that an event you have purchased tickets for gets canceled and is not rescheduled, you would typically be entitled to a refund.
+
+5. **Duplicate Charges:** If you are charged multiple times for the same item or service, please notify us immediately so that we can rectify the situation and process a refund if applicable.
+
+6. **Non-receipt of Goods:** If you do not receive your ordered product within the expected timeframe, you may be eligible for a refund.
+
+Please note that specific refund policies may vary among different vendors or service providers. It's always a good practice to review the terms and conditions or contact the specific vendor for more details on their refund policy. If you have any specific questions or concerns regarding a particular purchase, please provide me with the necessary details, such as the {{Order Number}} or other relevant information, and I'll be glad to assist you further.
+
+Is there anything else I can help you with?",Fail,Pass,Unclear or wrong length,NA,"The answer accurately and helpfully lists refund scenarios, though it is slightly wordy.",1
+A50,reference,check_invoice,where do I find the bill from {{Person Name}}?,"Assuredly! I completely understand your need to locate the bill associated with {{Salutation}} {{Client Last Name}}, {{Person Name}}. To find the bill, you can navigate to the ""Billing"" section on our website or log in to your account and go to the ""Invoice"" tab. Alternatively, you can contact our customer support team who will be more than happy to assist you in finding the bill. Rest assured, we are here to help you every step of the way in locating the bill from {{Person Name}}.",Pass,Fail,NA,Unclear or wrong length,"The answer is overly repetitive and wordy, making it frustrating to read.",1
+A12,quick_bot,change_order,edit order {{Order Number}},"I'd be happy to help you edit your order! Could you please provide your order number and let me know the specific changes you'd like to make (such as updating the shipping address or changing an item)? 
+
+Please note that we can only modify orders that haven't shipped yet. I'll get this sorted for you right away!",Pass,Fail,NA,Missing next steps,The bot asks for the order number even though it was already provided in the customer message as a slot.,0

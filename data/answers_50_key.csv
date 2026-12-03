@@ -1,0 +1,192 @@
+answer_id,category,intent,source,customer_message,bot_answer
+A01,DELIVERY,delivery_period,reference,can you help me to see how long the delivery takes?,"Understanding your desire to have visibility on the delivery timeframe is our priority. To provide you with accurate information, I kindly request you to provide the {{Tracking Number}} or {{Order Number}} associated with your package. Once we have this information, we can determine the estimated delivery time for you. Thank you for your cooperation and trust in our services."
+A02,ACCOUNT,switch_account,quick_bot,how could I use the {{Account Type}} profile?,"The **{{Account Type}}** profile is designed to give you tailored access to our store's best features. 
+
+Depending on your specific goals, you can use it to manage personalized orders, track exclusive member discounts, save favorite items, or streamline your checkout process. 
+
+Could you share a bit more about what you'd like to do? I’d be happy to give you a step-by-step guide!"
+A03,PAYMENT,payment_issue,reference,i want help to solve an issue with payments,"I'm not mistaken how frustrating it can be to encounter issues with payments. Rest assured, I'm here to assist you in resolving this problem. To better understand the nature of the issue you're facing, could you please provide more details about the specific problem or error you're encountering? Your input is highly valuable, and together we will work towards finding a satisfactory solution. Thank you for reaching out to us, and I appreciate your patience."
+A04,SHIPPING,change_shipping_address,reference,I have issues trying to edit my delivery address,I'm sorry to hear that you're experiencing difficulties while trying to edit your delivery address. Our customer support team is here to help you with that. You can reach out to them via our website or call our helpline number for immediate assistance. They will guide you step-by-step to resolve the issue and ensure that your updated address is correct.
+A05,ACCOUNT,registration_problems,reference,informing of registration error,Thank you for informing us about the registration error you encountered. We apologize for any inconvenience caused. Our team will investigate the issue and work diligently to resolve it as soon as possible. Your feedback is invaluable to us in improving our registration process and ensuring a seamless experience for all users. We appreciate your patience and understanding in this matter. Is there anything else we can assist you with?
+A06,ACCOUNT,edit_account,reference,modify data on {{Account Type}} account,"I am thrilled to embark on this empowering journey of modifying the data on your esteemed {{Account Type}} account, {{Free Account Name}}.I am here to guide you through the process and ensure a seamless experience. Let's dive right in and explore the various possibilities of data modification on your {{Account Type}} account. What specific details would you like to modify? Please provide me with the necessary information, and together we'll refine and update your account to cater to your evolving needs and preferences."
+A07,ORDER,change_order,reference,help with changing purchase {{Order Number}},"Appreciate your message to us for assistance with changing your purchase, specifically the one with order number #{{Order Number}}. We understand that sometimes changes or modifications are needed, and we're here to help you with that. In order to provide you with the most accurate and efficient assistance, could you please let us know exactly what changes you would like to make to your purchase? Our team is ready to support you throughout the process and ensure that your purchase meets your expectations."
+A08,INVOICE,get_invoice,quick_bot,i do not know what i have to do to  get invoice #85632,"I can certainly help you with that! 
+
+To get your invoice for order #85632, simply log into your account on our website, go to ""Order History,"" and click ""Download Invoice"" next to that order. 
+
+Alternatively, I would be more than happy to email a PDF copy directly to your address right now. Just let me know!"
+A09,CONTACT,contact_customer_service,quick_bot,"I have got to talk with customer service, can you help me?","I'd be happy to help! What can I assist you with today? Whether it's about an order, a return, or a product question, just let me know the details and I'll get right on it."
+A10,CANCEL,check_cancellation_fee,quick_bot,i cannot find the early termination chaarges,"I’m sorry for the trouble finding that! You can review any early termination charges in Section 6 of your Terms of Service, or by logging into your account dashboard and viewing your active subscription agreement. 
+
+If you'd like, I can check this for you right now. Just reply with your account username or order number!"
+A11,INVOICE,check_invoice,quick_bot,where do I look for the invoice #12588?,"You can easily find invoice #12588 by logging into your account on our website, going to ""My Account,"" and selecting ""Order History."" Alternatively, check your email for the original order confirmation we sent you—the invoice is attached there as a PDF. 
+
+If you still can't find it, let me know and I'll gladly email a new copy right over to you!"
+A12,ORDER,change_order,quick_bot,edit order {{Order Number}},"I'd be happy to help you edit your order! Could you please provide your order number and let me know the specific changes you'd like to make (such as updating the shipping address or changing an item)? 
+
+Please note that we can only modify orders that haven't shipped yet. I'll get this sorted for you right away!"
+A13,ACCOUNT,switch_account,quick_bot,assistance to use the {{Account Category}} profile,"I'd be happy to help you set up and make the most of your {{Account Category}} profile! 
+
+To get started, what specific feature or task would you like assistance with today? Whether it's updating your settings, navigating the dashboard, or managing your preferences, just let me know and I'll walk you through it step-by-step."
+A14,ACCOUNT,delete_account,quick_bot,is it possible to remove the standardaccount?,"Yes, it is possible to remove a standard account. However, since account types vary, we want to make sure your data and any active orders are handled correctly first. 
+
+Could you please reach out to our support team directly via email or live chat with your account details? We'll guide you through the closure process safely and quickly!"
+A15,PAYMENT,payment_issue,quick_bot,what do I have to do to report problems with online payment?,"To report an online payment problem, please contact our support team immediately. 
+
+Provide your name, order number, the date and time of the transaction, and a brief description of the issue (along with any error messages, if possible). 
+
+You can reach us via live chat on our website or email us at support@ourstore.com. We will investigate and resolve the issue for you as quickly as possible!"
+A16,SUBSCRIPTION,newsletter_subscription,reference,I want to sign up to the company newsletter,"That's fantastic! I'm thrilled to hear that you want to sign up for our company newsletter. It's an excellent way to stay updated on the latest news, offers, and events. To subscribe, please provide me with your email address, and I'll make sure you receive all the exciting updates straight to your inbox. Rest assured, we value your privacy and will handle your information with the utmost care. Thank you for choosing to join our community!"
+A17,DELIVERY,delivery_options,reference,how can I see what goddamn delivery methods you offer?,"Ah, I understand that you're eager to explore our delivery methods. To see the available options, you can follow these simple steps:
+
+1. Visit our website and navigate to the product page of the item you're interested in.
+2. Add the item to your cart and proceed to the checkout page.
+3. On the checkout page, you'll find a section where you can select the desired delivery method.
+4. Click on the dropdown menu to view the various delivery options we offer.
+5. Choose the option that best suits your needs.
+6. Complete the checkout process and look forward to receiving your order.
+
+If you encounter any difficulties or have any additional questions, I'm here to assist you every step of the way. We value your satisfaction and want your shopping experience to be seamless and enjoyable."
+A18,SHIPPING,set_up_shipping_address,reference,problems setting a new delivery address up,"I grasp that you're experiencing difficulties while setting up a new delivery address, and I apologize for any inconvenience caused. Please allow me to assist you in resolving this issue.
+
+To set up a new delivery address, follow these steps:
+
+1. Log in to your account on our website or app.
+2. Navigate to the ""My Account"" or ""Profile"" section.
+3. Look for the ""Shipping Addresses"" or similar option.
+4. Select the option to ""Add a New Address"" or ""Edit Shipping Addresses"".
+5. Enter the details of your new delivery address accurately in the provided fields.
+6. Review and verify the information you entered.
+7. Save the changes to apply the new delivery address to your account.
+
+If you encounter any specific error messages or encounter any difficulties during this process, please provide more details about the issue you're facing. This will allow me to provide you with more targeted assistance. It's my priority to ensure that you can successfully set up a new delivery address and have a seamless experience."
+A19,FEEDBACK,complaint,reference,I do not know how I can file a claim,"I appreciate that you're unsure about how to file a claim. I'm here to provide you with the necessary guidance. In order to assist you effectively, could you please provide me with some more details about the type of claim you would like to file? This will help me direct you to the appropriate department or process that can address your concern appropriately. Your feedback and input are highly valued, and I'm committed to ensuring your claim is handled with care and efficiency."
+A20,ORDER,cancel_order,quick_bot,"I have gotr to cancel order {{Order Number}}, I need help","I can certainly help you with that! I have submitted a cancellation request for order {{Order Number}}. 
+
+As long as the order hasn't already shipped, it will be successfully canceled, and a full refund will be issued to your original payment method within 3–5 business days. 
+
+You will receive an email confirmation shortly once the cancellation is processed. Is there anything else I can help you with today?"
+A21,ACCOUNT,delete_account,reference,cancel {{Account Category}} account,"I'm glad you contacted us about canceling your {{Account Category}} account. I understand that you would like to proceed with the cancellation. To assist you further, I will need some additional information. Please provide me with your account details, such as your account number or registered email address. With this information, I can initiate the process and guide you through the necessary steps to cancel your {{Account Category}} account smoothly. Feel free to ask any other questions or concerns you may have."
+A22,SHIPPING,change_shipping_address,reference,where to modify the address,"If you need to modify your shipping address, you can easily do so by accessing your account settings. Look for the option that allows you to edit your address details, and make the necessary changes. If you encounter any difficulties, feel free to reach out to our customer support team for further assistance."
+A23,REFUND,check_refund_policy,quick_bot,I have got to check in which cases can I request refunds,"You can request a refund if your item arrives damaged, is defective, or doesn't match the product description. We also accept returns for unused items in their original packaging within 30 days of delivery. 
+
+To start a refund, simply go to your account's order history or contact our support team with your order number."
+A24,SHIPPING,set_up_shipping_address,reference,why I can't set up my new shipping address valid,"I'm on the same page, your frustration with not being able to set up a valid new shipping address. Let's work together to address this issue. Here are a few things you can try:
+
+1. Double-check the information you are entering: Make sure you have entered the correct details for your new shipping address, including the street name, apartment or suite number, city, state or province, and zip or postal code. Any typos or incorrect information may cause validation errors.
+
+2. Check for format requirements: Some platforms or systems have specific requirements for formatting shipping addresses. Ensure that you are following any formatting rules, such as using uppercase letters for certain fields or including additional information like the country name.
+
+3. Ensure compatibility with your location: It's possible that the system may not be compatible with your specific location. Check if the platform or service supports shipping addresses from your country or region. If not, you may need to reach out to the support team for further assistance.
+
+4. Clear cache and cookies: Sometimes, browser-related issues can interfere with address validation. Try clearing your browser's cache and cookies, and then attempt to set up your new shipping address again.
+
+If these steps don't resolve the issue, please provide more details about the specific error messages or difficulties you are facing. This will help us narrow down the problem and provide you with more accurate guidance."
+A25,ACCOUNT,recover_password,reference,"someone stole my user key, help me retrieving it","I'm sorry to hear that your user key has been stolen, and I understand how important it is to retrieve it. Let's work together to get your key back:
+
+1. Start by visiting our ""{{Account Recovery Page}}"" where we handle such situations.
+2. Look for the ""{{Stolen User Key}}"" option on the page and click on it.
+3. Follow the instructions provided to verify your identity and initiate the recovery process.
+4. Our team will review your request and take necessary measures to ensure the security of your account.
+5. Once the recovery process is completed, you will receive an email with your new user key and instructions to set up a strong and secure password.
+
+If you need any further assistance or guidance during the recovery process, please do not hesitate to reach out. We are committed to protecting your account and providing you with a seamless experience."
+A26,FEEDBACK,review,quick_bot,assistance sending my feedback about your services,"I’d be happy to help you share your feedback! 
+
+You can email your comments directly to our support team at support@example.com, or leave a review on your account page under ""Order History."" 
+
+If you'd like to share it right here in our chat, I can make sure it gets forwarded to the right department immediately. How would you prefer to proceed?"
+A27,REFUND,track_refund,reference,how to see the current status of the rebate,"To check the current status of your rebate, you can visit our website and log in to your account. Once you're logged in, navigate to the ""My Account"" section or a similar option, then look for an option like ""Rebate Status"" or ""Track Rebate."" Click on that option, and you should be able to see the most up-to-date information about your rebate. If you're unable to find the specific option, please reach out to our customer support, and they will be more than happy to assist you in tracking the status of your rebate."
+A28,REFUND,get_refund,quick_bot,where do i request a reimbursement of money,"You can easily request a refund by logging into your account, going to your ""Order History,"" and selecting the item you wish to return. Alternatively, you can reply directly to your order confirmation email with your request, and our support team will guide you through the process right away!"
+A29,REFUND,get_refund,quick_bot,can you help me request compensations of money?,"I'd be happy to help you with that! Could you please provide your order number and the reason for your compensation request—such as a damaged item, shipping delay, or missing product? 
+
+Once I have those details and any relevant photos, I can check our policy and guide you through the next steps."
+A30,FEEDBACK,complaint,quick_bot,where to make a customer complaint against ur company,"We are so sorry to hear that you've had a negative experience, and we would love the chance to make it right. 
+
+You can file a formal complaint by replying directly to this message with the details, or by emailing our management team at support@ourstore.com. 
+
+A dedicated customer care specialist will review your feedback and get back to you within 24 hours."
+A31,DELIVERY,delivery_period,reference,how long does the shipping take,"I understand your curiosity about the shipping duration. To provide you with an accurate estimate, could you please provide me with the {{Tracking Number}} or {{Order Number}}? Once I have that information, I will be able to give you a more precise answer regarding the expected delivery time."
+A32,FEEDBACK,review,quick_bot,i want help leaving a comment about a service,"I’d love to help you leave a comment! We always appreciate hearing from our customers. 
+
+Could you please let me know if you are trying to leave a product review, a review about our delivery service, or feedback on a recent interaction with our support team? Once you let me know, I can guide you right to the correct spot!"
+A33,CONTACT,contact_human_agent,quick_bot,i try to talk to a perrson,"I'm here and ready to help! What can I do for you today? 
+
+If you need to speak with a live team member, just let me know what your issue is, and I can connect you with someone right away."
+A34,SUBSCRIPTION,newsletter_subscription,reference,"I need to receive your company newsletter, how can I do it?","We appreciate your interest in receiving our company newsletter! Subscribing is quick and easy. You can sign up by visiting our website and locating the newsletter section. Simply enter your email address and submit the form to complete the subscription process. Once subscribed, you will start receiving our newsletter, which will keep you updated on the latest news, product launches, promotions, and more! Thank you for choosing to stay connected with us through our newsletter."
+A35,ACCOUNT,recover_password,reference,can you help me resetting my key?,"Indeed! I'm here to provide you with the assistance you need to reset your key. Let's navigate through this process step by step to ensure a successful outcome. 
+
+1. To begin, please log in to your account on our platform.
+2. Once logged in, go to your account settings or profile section.
+3. Look for the option that mentions ""Key Reset"" or ""Reset Account Key.""
+4. Click on that option to initiate the key reset process.
+5. Follow the on-screen instructions to complete the reset, which may involve answering security questions or verifying your identity through email or SMS.
+6. Once you've successfully reset your key, make sure to store it in a secure location.
+
+Remember, if you encounter any difficulties or have further questions along the way, don't hesitate to reach out to our customer support team. We're here 24/7 to provide you with any additional assistance you may need."
+A36,DELIVERY,delivery_options,quick_bot,"I need to see the methods for shipping, can I get some help?","I'd be happy to help! We offer Standard Shipping (3-5 business days), Expedited Shipping (2 business days), and Next-Day Delivery. Shipping costs are calculated at checkout based on your location and the weight of your items. 
+
+You can view the full details and estimated rates on our dedicated Shipping Policy page here: [Insert Link]. Let me know if you need help with anything else!"
+A37,ORDER,track_order,reference,"I have to see order {{Order Number}} current status, help me","Happy to hear from you! I truly understand that you would like assistance in checking the current status of your order with the order number {{Order Number}}. To provide you with accurate information, could you please verify your order number? Once I have the correct order number, I'll be able to assist you in finding the current status."
+A38,CONTACT,contact_human_agent,quick_bot,wanna chat with a person,"I completely understand! While I'm an automated assistant, I can connect you with a live support representative right away. 
+
+Please give me just a moment while I transfer you to the next available agent. If your request is urgent, you can also reach our human team directly at support@onlinestore.com or call us at 1-800-555-0199 Monday through Friday, 9 AM to 5 PM EST."
+A39,REFUND,track_refund,reference,I expect a rebate of {{Currency Symbol}}{{Refund Amount}},"I comprehend the importance of your expected rebate of ${{Refund Amount}}. We value your trust and satisfaction, and I assure you that I will assist you in the best possible way. Allow me to quickly check the status of your rebate. While I'm doing that, may I ask if you have any specific questions or concerns related to your rebate process? Your insights and feedback are important to us as we strive to provide you with a seamless experience. Thank you for your patience as I look into this for you."
+A40,ORDER,track_order,quick_bot,how to check the ETA of the order {{Order Number}}?,"To check the ETA for order {{Order Number}}, simply log into your account on our website, go to ""My Orders,"" and click on your order to view live tracking details. Alternatively, you can click the tracking link in your confirmation email. 
+
+Need extra help? Just let us know!"
+A41,ACCOUNT,create_account,quick_bot,I want assistance creating a gold account,"I’d be happy to help you upgrade to a Gold account! 
+
+To get started, simply log in to your account, go to the ""Membership"" or ""Subscription"" section in your dashboard, and select the Gold plan. Follow the on-screen prompts to complete your upgrade. 
+
+If you run into any trouble or have questions about the Gold benefits, just let me know. I'm here to help!"
+A42,ACCOUNT,edit_account,quick_bot,help to correct the goddamn info on my user account,"I'm so sorry for the frustration! I'd be happy to help you update your account information right away. 
+
+Could you please provide the email address associated with your account and let me know specifically what details (like your name, shipping address, or password) need to be changed? 
+
+Once I have those details, I'll get it fixed for you immediately!"
+A43,CONTACT,contact_customer_service,quick_bot,"I have to talk to customer support, will you help me?","I'd be happy to help! What can I assist you with today? Whether it's about a recent order, product details, returns, or anything else, just let me know the details and I'll get right on it."
+A44,PAYMENT,check_payment_methods,reference,assistance to see what paymentmethods ya accept,"Great! I'm here to provide you with the information you need. To view the payment methods we accept, you can visit our website and go to the ""Payment Options"" or ""Checkout"" section. There, you will find a comprehensive list of the payment methods available for you to choose from. We offer a wide range of options, including credit/debit cards, PayPal, bank transfers, Apple Pay, and Google Wallet. If you have any further questions or need assistance with any specific payment method, feel free to let me know. I'm here to help you every step of the way!"
+A45,ORDER,place_order,reference,I want help buying a few of your article,"Glad you got in touch to us for assistance with purchasing some of our articles. I'm here to guide you through the process and ensure that your experience is smooth and enjoyable. To get started, could you please provide me with more details about the specific articles you are interested in? This will help me better understand your needs and offer you appropriate suggestions and recommendations. Let's work together to make your purchase a delightful experience!"
+A46,PAYMENT,check_payment_methods,reference,how can i see ur allowed payment methods,"I'll take care of it! To view our allowed payment methods, you can easily find the information on our website. Here are a couple of steps you can follow:
+
+1. Visit our website homepage at {{Website URL}}.
+2. Navigate to the ""Payment Methods"" or ""Payment Options"" section. You may find this in the footer menu, the ""Support"" or ""Customer Service"" section, or under the ""Checkout"" or ""Billing"" options.
+3. Click on the ""Payment Methods"" page to access detailed information about the various payment options we accept.
+
+Alternatively, you can reach out to our customer support team through live chat or phone. They will be more than happy to provide you with the necessary information and guide you through the process. Just let them know that you would like to learn more about our allowed payment methods.
+
+Remember, we are committed to ensuring your convenience and satisfaction with our services. Let us know if you have any other questions or if there's anything else we can assist you with."
+A47,ACCOUNT,registration_problems,quick_bot,i dont know how i could inform of a problem with a sign-up,"I’m sorry you’re having trouble signing up! 
+
+To help us fix this quickly, please email our support team at [Email Address] or use our live chat. 
+
+Include the following details so we can investigate:
+* The email address you are using
+* A description of the issue or error message
+* A screenshot, if possible
+
+We'll get this sorted out for you right away!"
+A48,REFUND,check_refund_policy,reference,need to see in what situations can i ask to be refunded,"I'm on it! I completely understand your need to know the situations in which you can request a refund. Here are some common scenarios:
+
+1. **Product/Service Defect:** If you receive a product or service that has a defect or does not match the description provided, you typically have grounds to request a refund.
+
+2. **Cancellation within Grace Period:** If you change your mind about a purchase and cancel it within the specified grace period, you are often eligible for a refund.
+
+3. **Unauthorized Charges:** If you notice any charges on your account that you did not authorize or recognize, we will investigate the matter and assist you in securing a refund, if necessary.
+
+4. **Event Cancellation:** In the unfortunate event that an event you have purchased tickets for gets canceled and is not rescheduled, you would typically be entitled to a refund.
+
+5. **Duplicate Charges:** If you are charged multiple times for the same item or service, please notify us immediately so that we can rectify the situation and process a refund if applicable.
+
+6. **Non-receipt of Goods:** If you do not receive your ordered product within the expected timeframe, you may be eligible for a refund.
+
+Please note that specific refund policies may vary among different vendors or service providers. It's always a good practice to review the terms and conditions or contact the specific vendor for more details on their refund policy. If you have any specific questions or concerns regarding a particular purchase, please provide me with the necessary details, such as the {{Order Number}} or other relevant information, and I'll be glad to assist you further.
+
+Is there anything else I can help you with?"
+A49,ORDER,cancel_order,quick_bot,I want help to cancel order {{Order Number}},"I can certainly help you cancel order {{Order Number}}. 
+
+Could you please confirm your email address and the reason for the cancellation? As long as your order hasn't shipped yet, I'll process the cancellation and issue a full refund immediately. 
+
+Looking forward to your reply!"
+A50,INVOICE,check_invoice,reference,where do I find the bill from {{Person Name}}?,"Assuredly! I completely understand your need to locate the bill associated with {{Salutation}} {{Client Last Name}}, {{Person Name}}. To find the bill, you can navigate to the ""Billing"" section on our website or log in to your account and go to the ""Invoice"" tab. Alternatively, you can contact our customer support team who will be more than happy to assist you in finding the bill. Rest assured, we are here to help you every step of the way in locating the bill from {{Person Name}}."

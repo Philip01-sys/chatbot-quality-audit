@@ -1,0 +1,6 @@
+.Rproj.user/
+.Rhistory
+.RData
+.Renviron
+data/bitext_raw.csv
+~$*.xlsx

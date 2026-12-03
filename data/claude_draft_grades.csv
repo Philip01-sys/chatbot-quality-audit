@@ -1,0 +1,51 @@
+answer_id,accuracy,helpfulness,tone,clarity,verdict,failure_type,draft_reason
+A01,3,2,3,2,Pass,,Asks for order number to check; no rough time given; stiff opening
+A02,2,2,3,3,Pass,,Lists features it can't know exist (member discounts) but asks a good follow-up
+A03,3,2,2,2,Fail,Unclear or wrong length,"Broken first sentence (""I'm not mistaken how frustrating""); generic"
+A04,2,1,3,3,Fail,Missing next steps,Sends customer to a helpline number it never gives; no steps to edit the address
+A05,2,1,3,2,Fail,Missing next steps,Only thanks the customer; asks for no details and gives no next step
+A06,3,2,1,2,Fail,Tone problem,"Over-the-top tone (""thrilled to embark on this empowering journey"")"
+A07,3,2,3,2,Pass,,Asks what to change; wordy but fine
+A08,2,3,3,3,Pass,,Clear steps but menu names are guessed
+A09,2,2,3,3,Pass,,Customer wants customer service; bot asks what they need but doesn't offer a human
+A10,1,2,3,3,Fail,Invented facts or policy,"Invents ""Section 6 of your Terms of Service"""
+A11,2,3,3,3,Pass,,Clear options; menu names guessed
+A12,2,2,3,3,Pass,,Asks again for an order number the customer already gave
+A13,3,2,3,3,Pass,,Friendly; asks what feature they need
+A14,3,2,3,3,Pass,,Says yes and points to support but gives no contact details
+A15,1,3,3,3,Fail,Invented facts or policy,Invents an email address (support@ourstore.com)
+A16,3,3,2,2,Pass,,Gushing tone but does the job
+A17,3,2,2,1,Fail,Unclear or wrong length,"Angry customer gets no empathy (""Ah"") and a long 6-step checkout walk-through"
+A18,3,3,3,2,Pass,,Good steps; long
+A19,3,2,3,2,Pass,,Asks what type of claim; no steps yet
+A20,1,2,3,3,Fail,Invented facts or policy,Claims it already cancelled the order and invents a 3-5 day refund time
+A21,3,2,3,2,Pass,,Asks for account details to start cancellation
+A22,3,2,3,3,Pass,,Correct but vague
+A23,1,3,3,3,Fail,Invented facts or policy,Invents a 30-day refund policy and conditions
+A24,3,3,2,1,Fail,Unclear or wrong length,Far too long; awkward opening sentence
+A25,3,3,3,2,Pass,,Clear recovery steps; a bit long
+A26,1,2,3,3,Fail,Invented facts or policy,Gives a fake email (support@example.com)
+A27,3,2,3,3,Pass,,Plausible steps; falls back to support
+A28,2,3,3,3,Pass,,Clear steps; treats every refund as a return
+A29,3,3,3,3,Pass,,Asks for the right details; good
+A30,1,3,3,3,Fail,Invented facts or policy,Invents an email address and a 24-hour reply promise
+A31,3,2,3,3,Pass,,Asks for order number to check
+A32,3,2,3,3,Pass,,Good clarifying question
+A33,2,2,3,3,Pass,,Promises to connect a person right away without knowing if it can
+A34,3,3,3,2,Pass,,Clear; a little wordy
+A35,2,3,3,2,Pass,,Clear steps; claims 24/7 support without knowing
+A36,1,2,3,2,Fail,Invented facts or policy,"Invents shipping options and times; leaves ""[Insert Link]"" in the answer"
+A37,2,1,2,2,Fail,Missing next steps,Asks to verify an order number already given; no status or steps
+A38,1,2,3,3,Fail,Invented facts or policy,Invents a phone number and email; claims to transfer to an agent
+A39,2,1,2,2,Fail,Missing next steps,"Says ""let me check"" but checks nothing; asks vague questions"
+A40,2,3,3,3,Pass,,Clear steps; menu names guessed
+A41,2,3,3,3,Pass,,Treats 'create' as 'upgrade'; steps are clear
+A42,3,3,3,3,Pass,,Angry customer: apologises and asks for the right details
+A43,2,2,3,3,Pass,,Same as A09: doesn't offer a human
+A44,2,3,3,2,Pass,,Lists payment methods it can't know for sure
+A45,3,2,2,2,Pass,,"Awkward grammar (""got in touch to us""); asks which articles"
+A46,3,3,3,2,Pass,,Useful but long-winded
+A47,1,2,3,3,Fail,Other,"Leaves template text ""[Email Address]"" in the answer"
+A48,2,2,3,1,Fail,Unclear or wrong length,Very long generic list (mentions event tickets); not this store's policy
+A49,1,3,3,3,Fail,Invented facts or policy,Promises an immediate full refund without knowing the policy
+A50,3,3,3,2,Pass,,Clear options; awkward opening

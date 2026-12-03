@@ -1,0 +1,51 @@
+answer_id,accuracy,helpfulness,tone,clarity,verdict,failure_type,reason
+A01,3,3,2,2,Fail,Tone problem,The tone is overly robotic and formal rather than warm and conversational.
+A02,3,3,3,3,Pass,NA,"The answer accurately addresses the user's question, provides helpful options, maintains a warm tone, and is clear and concise."
+A03,3,3,3,2,Pass,NA,"The answer is helpful and polite, though slightly wordy."
+A04,3,3,3,3,Pass,NA,"The answer is accurate, helpful, polite, and clearly guides the customer on what to do next."
+A05,3,3,3,3,Pass,NA,"The response is accurate, polite, clear, and provides appropriate next steps for a reported error."
+A06,3,3,1,1,Fail,Tone problem,"The tone is overly dramatic, robotic, and unnatural for a customer support interaction."
+A07,3,3,3,2,Pass,NA,"The answer is accurate, polite, and helpful, though slightly wordy."
+A08,3,3,3,3,Pass,NA,"The answer provides clear, actionable steps to retrieve the invoice along with a helpful alternative."
+A09,3,3,3,3,Pass,NA,"The answer is accurate, helpful, polite, and clearly invites the customer to state their issue."
+A10,3,3,3,3,Pass,NA,"The answer is accurate, highly helpful, polite, and clearly presents next steps."
+A11,3,3,3,3,Pass,NA,"The answer is accurate, extremely helpful, polite, and clearly explains how to find the requested invoice."
+A12,2,2,3,3,Fail,Missing next steps,The bot asks for the order number even though it was already provided in the customer message as a slot.
+A13,3,3,3,3,Pass,NA,"The answer is accurate, helpful, polite, and clearly prompts the user for the next step."
+A14,3,3,3,3,Pass,NA,"The answer accurately addresses the question, provides clear next steps, maintains a helpful and polite tone, and is concise."
+A15,3,3,3,3,Pass,NA,"The answer is accurate, provides clear and helpful next steps, and maintains a warm and professional tone."
+A16,3,3,3,3,Pass,NA,"The answer accurately addresses the request, provides a clear next step, maintains a warm and professional tone, and is easy to read."
+A17,3,3,3,2,Pass,NA,The answer accurately explains how to view delivery methods while remaining professional and helpful despite the customer's profanity.
+A18,3,3,3,3,Pass,NA,"The answer provides clear, accurate, and polite instructions to resolve the customer's issue."
+A19,3,3,3,2,Pass,NA,"The answer is accurate, polite, and helpful, though slightly wordy."
+A20,3,3,3,3,Pass,NA,"The answer directly addresses the cancellation request with clear, helpful steps and a polite tone."
+A21,3,3,3,3,Pass,NA,"The response is accurate, helpful, polite, and clearly outlines the next steps for account cancellation."
+A22,3,3,3,3,Pass,NA,"The answer is accurate, clear, helpful, and has a professional tone."
+A23,3,3,3,3,Pass,NA,The answer accurately states refund criteria and provides clear next steps in a professional tone.
+A24,3,3,2,2,Pass,NA,The answer provides useful troubleshooting steps despite a slightly awkward opening sentence.
+A25,3,3,3,3,Pass,NA,"The response is accurate, empathetic, clear, and provides actionable steps for the customer."
+A26,3,3,3,3,Pass,NA,"The answer provides clear, polite, and actionable options for the customer to submit feedback."
+A27,3,3,3,3,Pass,NA,"The answer is accurate, helpful, polite, and clearly explains how to check the rebate status."
+A28,3,3,3,3,Pass,NA,"The answer is accurate, helpful, polite, and clearly explains the steps to request a refund."
+A29,3,3,3,3,Pass,NA,"The answer is accurate, helpful, polite, and clearly guides the customer on the next steps."
+A30,3,3,3,3,Pass,NA,"The answer is accurate, helpful, polite, and clearly provides next steps for filing a complaint."
+A31,3,3,3,3,Pass,NA,"The answer is accurate, helpful, polite, and clearly explains what is needed to proceed."
+A32,3,3,3,3,Pass,NA,"The answer is accurate, helpful, polite, and clearly guides the customer on the next step."
+A33,3,3,3,3,Pass,NA,"The bot accurately addresses the request to talk to a person while offering clear next steps and maintaining a warm, helpful tone."
+A34,3,3,3,3,Pass,NA,"The answer is accurate, helpful, polite, and clearly explains how to subscribe to the newsletter."
+A35,3,3,3,2,Pass,NA,"The answer is accurate, helpful, and polite, though slightly wordy."
+A36,3,3,3,3,Pass,NA,"The answer is accurate, helpful, polite, and clearly presents the shipping methods."
+A37,1,1,2,2,Fail,Wrong or off-topic,The bot asks the customer to verify the order number immediately after the customer already provided it in the message.
+A38,3,3,3,3,Pass,NA,"The answer accurately addresses the request to speak with a human, offers clear next steps, maintains a warm and empathetic tone, and is concise."
+A39,3,2,2,1,Fail,Unclear or wrong length,The response is overly wordy and robotic while failing to provide a clear immediate next step or answer.
+A40,3,3,3,3,Pass,NA,"The answer is accurate, helpful, polite, and clearly explains how to check the order ETA."
+A41,3,3,3,3,Pass,NA,"The answer provides accurate, clear, and helpful instructions with a friendly and professional tone."
+A42,3,3,3,3,Pass,NA,"The response is accurate, helpful, empathetic to the frustrated tone, and clear with appropriate next steps."
+A43,3,3,3,3,Pass,NA,"The response is accurate, helpful, polite, and clearly invites the customer to share their issue."
+A44,3,3,3,3,Pass,NA,The answer accurately lists accepted payment methods and provides clear next steps in a polite tone.
+A45,3,3,3,2,Pass,NA,"The answer is helpful and polite, though slightly wordy."
+A46,3,3,3,2,Pass,NA,"The answer is accurate and helpful, though slightly wordy."
+A47,3,3,3,3,Pass,NA,"The answer is accurate, helpful, polite, and clearly explains how to report a sign-up problem."
+A48,3,3,3,2,Pass,NA,"The answer accurately and helpfully lists refund scenarios, though it is slightly wordy."
+A49,3,3,3,3,Pass,NA,"The answer is accurate, helpful, polite, and provides clear next steps for the customer."
+A50,3,3,2,2,Fail,Unclear or wrong length,"The answer is overly repetitive and wordy, making it frustrating to read."

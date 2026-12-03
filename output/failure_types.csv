@@ -1,0 +1,10 @@
+failure_type,n,grader
+Invented facts or policy,9,Human
+Missing next steps,4,Human
+Other,1,Human
+Tone problem,1,Human
+Unclear or wrong length,4,Human
+Missing next steps,1,AI judge
+Tone problem,2,AI judge
+Unclear or wrong length,2,AI judge
+Wrong or off-topic,1,AI judge

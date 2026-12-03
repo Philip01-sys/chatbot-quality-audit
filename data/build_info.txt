@@ -1,0 +1,4 @@
+Bot model: gemini-flash-lite-latest
+Built: 2026-12-03 17:21:19.683389
+Judge model: gemini-flash-lite-latest 
+Judge model: gemini-flash-lite-latest 
